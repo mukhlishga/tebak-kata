@@ -144,7 +144,7 @@ function drawCustomWordHeader(
   const centerX = canvas.width / 2;
 
   // Title - moved lower and increased size
-  drawText(ctx, 'GoPay Tebak Kata', centerX, 55, {
+  drawText(ctx, 'Tebak Kata', centerX, 55, {
     font: 'bold 28px Arial',
     fillStyle: '#1f2937',
   });
