@@ -1,4 +1,4 @@
-# Lokalise Website
+# Tebak Kata
 
 Frontend website for Tebak Kata, a Wordle-inspired game in GoPay app that supports Indonesian and English languages. Gained around 1K daily new users and engaged around 1.5K DAU. 
 
