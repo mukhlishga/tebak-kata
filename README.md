@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Lokalise Website
 
-## Getting Started
+Frontend website for Tebak Kata, a Wordle-inspired game in GoPay app that supports Indonesian and English languages. Gained around 1K daily new users and engaged around 1.5K DAU. 
 
-First, run the development server:
+My project at GoTo / Gojek Hackathon 2025, won the 3rd biggest DAU (Daily Active Users) out of 13 teams across Indonesia, India, Singapore, and China.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Requirements
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- npm ^7
+- nextjs ^15.5.7
+- react ^19.2.1
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Setting up project
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Make a .env file in the root directory, fill it with the required keys as indicated in .env.sample file
 
-## Learn More
+2. Install all dependencies
+   ```
+   npm install
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+3. Run project
+   ```
+   npm run dev
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+4. Short demo
+<p align="center">
+  <img src="https://github.com/mukhlishga/tebak-kata/blob/master/tabak-kata-id.gif" alt="tebak-kata" />
+</p>
